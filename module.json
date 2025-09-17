@@ -1,0 +1,11 @@
+{
+    "name": "NotificationNew",
+    "alias": "notificationnew",
+    "description": "This is hdl ecommerce's NotificationNew module",
+    "keywords": ["NotificationNew", "hdlcommerce"],
+    "priority": 0,
+    "providers": [
+        "Modules\\NotificationNew\\Providers\\NotificationNewServiceProvider"
+    ],
+    "files": []
+}

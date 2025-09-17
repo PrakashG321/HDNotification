@@ -1,0 +1,24 @@
+{
+    "name": "hdl-ecommerce/notificationnew-module",
+    "description": "This is hdl ecommerce's NotificationNew module.",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Hdl E-commerce",
+            "email": "info@hdlcommerce.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\NotificationNew\\": ""
+        }
+    }
+}
